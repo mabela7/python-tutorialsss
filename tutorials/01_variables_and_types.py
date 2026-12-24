@@ -33,7 +33,7 @@ height_m = 1.72             # float: number with a fractional part
 language = "Python"         # str: text
 is_learning = True          # bool: True or False
 
-print("\\nTypes:")
+print("\nTypes:")
 print(type(age))
 print(type(height_m))
 print(type(language))
@@ -43,7 +43,7 @@ print(type(is_learning))
 age_as_text = str(age)
 height_as_whole_number = int(height_m)  # int(1.72) becomes 1; it truncates.
 
-print("\\nConverted values:")
+print("\nConverted values:")
 print(age_as_text, type(age_as_text))
 print(height_as_whole_number, type(height_as_whole_number))
 
